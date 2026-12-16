@@ -45,10 +45,10 @@
 
 ![Python, PyTorch, TensorFlow](https://skillicons.dev/icons?i=py,pytorch,tensorflow&perline=5)
 
-**AI 코딩 에이전트:** Claude Code · Codex · Cursor · Antigravity · 에이전트 하네스 · 에이전트 스킬 · 멀티 에이전트 오케스트레이션 · 에이전트 평가
-**언어 & 프레임워크:** Python · PyTorch · TensorFlow · Transformers
-**NLP & LLM:** 프롬프트 엔지니어링 · 텍스트 데이터 증강 · Few-shot 프롬프팅 · 텍스트 분류
-**ML & 데이터:** Gradient Boosting · 클래스 불균형 처리 · 데이터 필터링
+**AI 코딩 에이전트:** Claude Code · Codex · Cursor · Antigravity · 에이전트 하네스 · 에이전트 스킬 · 멀티 에이전트 오케스트레이션 · 에이전트 평가\
+**언어 & 프레임워크:** Python · PyTorch · TensorFlow · Transformers\
+**NLP & LLM:** 프롬프트 엔지니어링 · 텍스트 데이터 증강 · Few-shot 프롬프팅 · 텍스트 분류\
+**ML & 데이터:** Gradient Boosting · 클래스 불균형 처리 · 데이터 필터링\
 **개발 & 인프라:** GitHub Actions · Docker · SQLite · Cloudflare Workers
 
 **관심 분야:** AI Agents · Agentic Workflow · AI 코딩 에이전트 · 에이전트 하네스 · 에이전트 평가 · Prompt Engineering · Low-resource Environments

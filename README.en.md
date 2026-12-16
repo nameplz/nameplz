@@ -45,10 +45,10 @@ I finished an M.S. in Convergence Software at Hallym University (Feb 2026), afte
 
 ![Python, PyTorch, TensorFlow](https://skillicons.dev/icons?i=py,pytorch,tensorflow&perline=5)
 
-**AI coding agents:** Claude Code · Codex · Cursor · Antigravity · Agent Harnesses · Agent Skills · Multi-agent Orchestration · Agent Evals
-**Languages & frameworks:** Python · PyTorch · TensorFlow · Transformers
-**NLP & LLM:** Prompt Engineering · Text Data Augmentation · Few-shot Prompting · Text Classification
-**ML & data:** Gradient Boosting · Class Imbalance Handling · Data Filtering
+**AI coding agents:** Claude Code · Codex · Cursor · Antigravity · Agent Harnesses · Agent Skills · Multi-agent Orchestration · Agent Evals\
+**Languages & frameworks:** Python · PyTorch · TensorFlow · Transformers\
+**NLP & LLM:** Prompt Engineering · Text Data Augmentation · Few-shot Prompting · Text Classification\
+**ML & data:** Gradient Boosting · Class Imbalance Handling · Data Filtering\
 **Dev & infra:** GitHub Actions · Docker · SQLite · Cloudflare Workers
 
 **Interests:** AI Agents · Agentic Workflow · AI Coding Agents · Agent Harnesses · Agent Evals · Prompt Engineering · Low-resource Environments
