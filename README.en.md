@@ -33,7 +33,7 @@ I finished an M.S. in Convergence Software at Hallym University (Feb 2026), afte
 
 ## 🎓 Earlier projects
 
-- **School-violence prevention chatbot (2023):** a KakaoTalk chatbot for elementary students on AWS Lambda, API Gateway, and RDS, with a cosine-similarity hybrid response that returns verified answers first. Best Paper Award, Korean Institute of Information and Communication Engineering.
+- **School-violence prevention chatbot (2023):** a KakaoTalk chatbot for elementary students on AWS Lambda, API Gateway, and RDS, with a cosine-similarity hybrid response that returns verified answers first. Best Paper Award, Korean Society of Computer and Information.
 - **User-reaction analysis with topic modeling (2022):** crawled about 100,000 community posts and used LDA topic modeling to analyze 7 main user reactions to a game company's issue response.
 
 ## 🧰 Tech stack & interests
