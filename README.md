@@ -1,6 +1,11 @@
 <!-- 언어 전환 -->
 
-**한국어** · [English](./README.en.md)
+**한국어** · [English](./README.en.md) 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
+  <img src="./banner-light.png" alt="YuHyeon Kim" width="100%">
+</picture>
 
 # 김유현
 

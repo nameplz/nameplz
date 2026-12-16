@@ -2,6 +2,11 @@
 
 [한국어](./README.md) · **English**
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
+  <img src="./banner-light.png" alt="YuHyeon Kim" width="100%">
+</picture>
+
 # YuHyeon Kim
 
 **NLP & LLM engineer** · medical text augmentation · prompt engineering · tooling for AI coding agents
